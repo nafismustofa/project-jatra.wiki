@@ -26,7 +26,7 @@ To use your own character, Jatra retargets its animations onto your character's 
 
 1. Create a new Blueprint class based on `/Jatra/Blueprints/BP_Jatra_RetargetedCharacter` character blueprint class.
 
-2. Generate an **IK Retargeter** asset for your character, using `/Jatra/Characters/UEFN_Mannequin/Meshes/SKM_UEFN_Mannequin` skeletal mesh as the source.
+2. Generate an **IK Retargeter** asset for your character, using `/Jatra/Characters/UEFN_Mannequin/Meshes/SKM_UEFN_Mannequin` skeletal mesh as the source. Tweak bone adjusments as necessary.
 
 3. In your new Blueprint, set **RetargetedMesh** to your character's skeletal mesh.
 
