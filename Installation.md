@@ -1,5 +1,3 @@
-# Installation
-
 1. Download the [latest release](../../releases/latest) for your Unreal Engine version from the [Releases page](../../releases).
 2. Extract it into your project's `Plugins` folder:
 
