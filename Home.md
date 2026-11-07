@@ -1,6 +1,3 @@
-# Jatra
-**A flexible locomotion system for Unreal Engine, built on GASP with a simple, data-driven overlay system.**
-
 ## What is Jatra?
 
 Jatra extends the **Game Animation Sample Project** with everything you need to get a character moving using motion matching, without wiring it all up yourself. Go from drop-in plugin to playable character in minutes.
