@@ -1,5 +1,3 @@
-# Quick Start
-
 > Before you begin make sure Jatra is installed and enabled. See [Installation](Installation). Jatra's content lives in the plugin's content folder. In the Content Browser, enable **Settings > Show Plugin Content** to see the `/Jatra` folder.
 
 ---
