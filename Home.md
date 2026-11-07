@@ -6,8 +6,8 @@ Jatra extends the **Game Animation Sample Project** with everything you need to 
 
 - **Customizable motion matching locomotion:** Built on Unreal Engine's motion matching system (Game Animation Sample Project).
 - **Data asset-driven animation:** Tune all movement and animation settings using data assets. Switch between different locomotion sets using data assets activated through gameplay tags.
-- **Overlay animation system:** Layer animations on top of locomotion with custom bone blending, configured through a data asset.
-- **Aim offset system:** Drive upper-body aiming with aim offset blend spaces activated through gameplay tags.
+- **Overlay animation system:** Layer animations on top of locomotion with custom bone blending, configured through data assets.
+- **Aim offset system:** Drive upper-body aiming with aim offset set in animation configs.
 - **Easy retargeting:** Works with any bipedal character through IK Retargeter asset.
 - **Dynamic camera system:** Adjusts the camera automatically for different locomotion states and aiming.
 
